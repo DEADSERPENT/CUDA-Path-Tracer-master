@@ -5,9 +5,9 @@ CUDA Path Tracer
 
 ![part1_image](img/part1.PNG)
 
-NAME: CHETAN PARTIBAN 
+NAME: SAMARTHA H V
 
-GPU: GTX 970m (Compute Capability 5.2) 
+GPU: RTX 3060 (Compute Capability 5.2) 
 
 Tested on Windows 10, i7-6700HQ @ 2.60 GHz 16Gb, GTX 970m 6Gb (Personal Laptop) 
 
