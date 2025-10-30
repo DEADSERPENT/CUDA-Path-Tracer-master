@@ -154,14 +154,14 @@ __host__ __device__ float triangleIntersectionTest(Geom triangle, Ray r,
         return -1;
     }
     else {
-        intersectionPoint = bary[0] * v1 
-            + bary[1] * v2 
-            + (1 - bary[0] - bary[1]) * v3;
+        intersectionPoint = bary[0] * v1
+            + bary[1] * v2
+            + bary[2] * v3;
 
-        normal = bary[0] * glm::vec3(triangle.transform[0]) 
-            + bary[1] * glm::vec3(triangle.transform[1]) 
-            + (1 - bary[0] - bary[1]) * glm::vec3(triangle.transform[2]);
+        normal = bary[0] * glm::vec3(triangle.transform[0])
+            + bary[1] * glm::vec3(triangle.transform[1])
+            + bary[2] * glm::vec3(triangle.transform[2]);
 
-        return bary[2];
+        return glm::length(r.origin - intersectionPoint);
     }
 }

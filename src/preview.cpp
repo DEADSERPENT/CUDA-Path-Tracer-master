@@ -184,6 +184,13 @@ void mainLoop() {
         // VAO, shader program, and texture already bound
         glDrawElements(GL_TRIANGLES, 6,  GL_UNSIGNED_SHORT, 0);
         glfwSwapBuffers(window);
+
+        // Auto-save after 100 iterations and exit
+        if (iteration >= 100) {
+            saveImage();
+            printf("Auto-saved image after %d iterations\n", iteration);
+            glfwSetWindowShouldClose(window, 1);
+        }
     }
     glfwDestroyWindow(window);
     glfwTerminate();

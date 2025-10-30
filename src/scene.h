@@ -17,7 +17,7 @@ private:
     int loadGeom(string objectid);
     int loadCamera();
     int loadMesh(string objectid);
-    Geom Scene::createTriangle(glm::vec3 v1, glm::vec3 v2, glm::vec3 v3, glm::vec3 n1, glm::vec3 n2, glm::vec3 n3, glm::mat4& transform, int materialId);
+    Geom createTriangle(glm::vec3 v1, glm::vec3 v2, glm::vec3 v3, glm::vec3 n1, glm::vec3 n2, glm::vec3 n3, glm::mat4& transform, int materialId);
 
 public:
     Scene(string filename);

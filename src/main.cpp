@@ -94,7 +94,7 @@ void loadGLtf(const char* filename) {
 int main(int argc, char** argv) {
     startTimeString = currentTimeString();
 
-    loadGLtf("../scenes/gltf_examples/2.0/Duck/gltf/Duck.gltf");
+    // loadGLtf("../scenes/gltf_examples/2.0/Duck/gltf/Duck.gltf"); // Commented out - file not present
 
     if (argc < 2) {
         printf("Usage: %s SCENEFILE.txt\n", argv[0]);

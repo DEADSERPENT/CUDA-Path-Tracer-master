@@ -126,10 +126,18 @@ TRANS       -3 4 3
 ROTAT       0 0 0
 SCALE       3 3 3
 
-// Mesh ../scenes/koi_fish/scene.gltf ../scenes/Cube/Cube.gltf ../scenes/gltf_examples/2.0/Duck/gltf/Duck.gltf
-MESH 8 
-../scenes/Cube/Cube.gltf
-material 3
+// Mesh disabled - files not present
+// MESH 8
+// ../scenes/Cube/Cube.gltf
+// material 3
+// TRANS       2 2 0
+// ROTAT       -90 -90 45
+// SCALE       1 1 1
+
+// Additional sphere to replace mesh
+OBJECT 7
+sphere
+material 4
 TRANS       2 2 0
-ROTAT       -90 -90 45
-SCALE       1 1 1
+ROTAT       0 0 0
+SCALE       1.5 1.5 1.5
